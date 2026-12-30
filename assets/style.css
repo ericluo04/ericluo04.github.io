@@ -387,6 +387,12 @@ main > .wrap > h2:first-child {
   margin: 0.35rem 0 0;
 }
 
+/* A page that opens on a plain paragraph (the 404 page) needs its own gap below
+   the subtitle. It matches the 1.6rem above a row of buttons. */
+.page-head + main > .wrap > p:first-child {
+  margin-top: 1.6rem;
+}
+
 /* --- Hero (home) --------------------------------------------------------- */
 
 .hero {
@@ -934,6 +940,7 @@ details.abstract[open] > summary {
   border: 1px solid var(--hairline);
   border-radius: var(--radius);
   background: var(--raised);
+  margin-top: 1.25rem;
   margin-bottom: 1.25rem;
 }
 
