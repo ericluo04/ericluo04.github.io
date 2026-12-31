@@ -807,6 +807,12 @@ details.abstract[open] > summary {
   background: var(--raised);
   border: 1px solid var(--hairline);
   border-radius: var(--radius);
+  transition: border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.resource:hover {
+  border-color: var(--accent);
+  background: var(--raised-high);
 }
 
 .resource-head {
@@ -933,7 +939,6 @@ details.abstract[open] > summary {
   border: 1px solid var(--hairline);
   border-radius: var(--radius);
   background: var(--raised);
-  margin-top: 1.25rem;
   margin-bottom: 1.25rem;
 }
 
